@@ -1,0 +1,13 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef4fb;
+  color: #1c2b3a;
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+h1 { color: #14539a; border-bottom: 3px solid #14539a; }
+h2 { color: #14539a; }
+a { color: #0b62c4; }
+table { border-collapse: collapse; width: 100%; background: white; }
+th, td { border: 1px solid #14539a; padding: 8px; text-align: center; }
