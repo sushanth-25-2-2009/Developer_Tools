@@ -1,6 +1,6 @@
 # My Portfolio
 
-Name: Vindhya
+Name: sushanth
 Course: B.Tech CSE
 
 ## Contents
